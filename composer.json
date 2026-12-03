@@ -1,9 +1,9 @@
 {
-    "name": "dmorenof/floorfy-sdk",
+    "name": "sdk-generator/floorfy-sdk",
     "description": "Unofficial PHP SDK for the Floorfy REST API (properties, panoramas, services, users, folders, analytics, watermarks, subscription).",
     "type": "library",
     "license": "MIT",
-    "homepage": "https://github.com/dmorenof/floorfy-sdk",
+    "homepage": "https://github.com/sdk-generator/floorfy-sdk",
     "keywords": [
         "sdk",
         "api-client",
@@ -18,8 +18,11 @@
         }
     ],
     "require": {
-        "dmorenof/sdk-runtime": "^1.14.1",
+        "sdk-generator/sdk-runtime": "^1.15.0",
         "php": "^8.4"
+    },
+    "replace": {
+        "dmorenof/floorfy-sdk": "self.version"
     },
     "require-dev": {
         "phpunit/phpunit": "^11.5",
