@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace FloorfySDK\Responses\Floorplan\Get\Room\Area\Post;
 
-final class RoomAreasResponse extends \Dmorenof\SdkRuntime\DTO
+final class RoomAreasResponse extends \SDKGenerator\Runtime\DTO
 {
     public string $area;
     public string $length;

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace FloorfySDK\Requests\Oh\Inprogress\Post;
 
-final class InprogressDataRequest extends \Dmorenof\SdkRuntime\DTO
+final class InprogressDataRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'id',

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace FloorfySDK\Responses\Agent\Get;
 
-final class Post extends \Dmorenof\SdkRuntime\DTO
+final class Post extends \SDKGenerator\Runtime\DTO
 {
     public string $email;
     public int $id;

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace FloorfySDK\Requests\Folder\Delete\Post;
 
-final class FolderDataRequest extends \Dmorenof\SdkRuntime\DTO
+final class FolderDataRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'id_folder',

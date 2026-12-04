@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace FloorfySDK\Responses\Properties\ById\Get;
 
-final class ByIdExtrasResponse extends \Dmorenof\SdkRuntime\DTO
+final class ByIdExtrasResponse extends \SDKGenerator\Runtime\DTO
 {
     public string $photographer;
 

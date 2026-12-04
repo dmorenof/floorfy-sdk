@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace FloorfySDK\Requests\Analytics\Summary\Post;
 
-final class SummaryDataRequest extends \Dmorenof\SdkRuntime\DTO
+final class SummaryDataRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'id_origin',

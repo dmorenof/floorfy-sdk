@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace FloorfySDK\Responses\Published\Ready\Post;
 
-final class ReadyPropertiesResponse extends \Dmorenof\SdkRuntime\DTO
+final class ReadyPropertiesResponse extends \SDKGenerator\Runtime\DTO
 {
     public string $id;
     public string $tour;

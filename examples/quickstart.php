@@ -7,7 +7,7 @@ require __DIR__ . '/../vendor/autoload.php';
 use FloorfySDK\Configuration;
 use FloorfySDK\FloorfyAPISDK;
 use FloorfySDK\Properties;
-use Dmorenof\SdkRuntime\Security\SecurityCredentials;
+use SDKGenerator\Runtime\Security\SecurityCredentials;
 
 $configuration = new Configuration();
 $configuration->securityCredentials = new SecurityCredentials(['AgencyToken' => getenv('FLOORFY_AGENCY_TOKEN') ?: '']);

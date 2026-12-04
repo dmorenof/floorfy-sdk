@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace FloorfySDK\Responses\Analytics\Visits\Post\Data;
 
-final class DataItemsResponse extends \Dmorenof\SdkRuntime\DTO
+final class DataItemsResponse extends \SDKGenerator\Runtime\DTO
 {
     public string $city;
     public string $country;

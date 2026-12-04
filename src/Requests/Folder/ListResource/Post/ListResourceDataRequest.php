@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace FloorfySDK\Requests\Folder\ListResource\Post;
 
-final class ListResourceDataRequest extends \Dmorenof\SdkRuntime\DTO
+final class ListResourceDataRequest extends \SDKGenerator\Runtime\DTO
 {
     public int $id_parent;
 

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace FloorfySDK\Requests\Services\Request\Post;
 
-final class ServicesDataRequest extends \Dmorenof\SdkRuntime\DTO
+final class ServicesDataRequest extends \SDKGenerator\Runtime\DTO
 {
     public bool $floorplan;
     public \FloorfySDK\Enums\Services\Request\Post\Data\DataTypeEnum $type;

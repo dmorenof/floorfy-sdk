@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace FloorfySDK\Requests\Floorplan\Get\Room\Area\Post;
 
-final class AreaDataRequest extends \Dmorenof\SdkRuntime\DTO
+final class AreaDataRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'id_origin',

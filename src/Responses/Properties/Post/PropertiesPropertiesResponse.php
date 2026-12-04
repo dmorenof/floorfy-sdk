@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace FloorfySDK\Responses\Properties\Post;
 
-final class PropertiesPropertiesResponse extends \Dmorenof\SdkRuntime\DTO
+final class PropertiesPropertiesResponse extends \SDKGenerator\Runtime\DTO
 {
     public bool $active;
     public int $id;

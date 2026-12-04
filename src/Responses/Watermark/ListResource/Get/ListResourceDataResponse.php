@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace FloorfySDK\Responses\Watermark\ListResource\Get;
 
-final class ListResourceDataResponse extends \Dmorenof\SdkRuntime\DTO
+final class ListResourceDataResponse extends \SDKGenerator\Runtime\DTO
 {
     public bool $active;
     public int $id;

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace FloorfySDK\Requests\Property\Add\Post\Data;
 
-final class DataLocationRequest extends \Dmorenof\SdkRuntime\DTO
+final class DataLocationRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'city',

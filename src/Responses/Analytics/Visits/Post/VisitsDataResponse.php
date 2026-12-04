@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace FloorfySDK\Responses\Analytics\Visits\Post;
 
-final class VisitsDataResponse extends \Dmorenof\SdkRuntime\DTO
+final class VisitsDataResponse extends \SDKGenerator\Runtime\DTO
 {
     public bool $has_more;
     public \FloorfySDK\Collections\Analytics\Visits\Post\Data\DataItemsCollection $items;

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace FloorfySDK\Responses\Subscription\Consumption\Get\Data\Tour;
 
-final class ServiceCreditsResponse extends \Dmorenof\SdkRuntime\DTO
+final class ServiceCreditsResponse extends \SDKGenerator\Runtime\DTO
 {
     protected const array PROPERTY_MAP = [
         '3d_tour' => '_3d_tour',

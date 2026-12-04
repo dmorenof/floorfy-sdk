@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace FloorfySDK\Responses\Oh\Contacts\Post\UsersItem;
 
-final class UsersItemActionsResponse extends \Dmorenof\SdkRuntime\DTO
+final class UsersItemActionsResponse extends \SDKGenerator\Runtime\DTO
 {
     public float $amount;
     public string $date_contact;

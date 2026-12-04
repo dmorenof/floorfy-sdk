@@ -36,7 +36,7 @@ composer require sdk-generator/floorfy-sdk
 use FloorfySDK\Configuration;
 use FloorfySDK\FloorfyAPISDK;
 use FloorfySDK\Properties;
-use Dmorenof\SdkRuntime\Security\SecurityCredentials;
+use SDKGenerator\Runtime\Security\SecurityCredentials;
 
 $configuration = new Configuration();
 $configuration->securityCredentials = new SecurityCredentials(['AgencyToken' => getenv('FLOORFY_AGENCY_TOKEN') ?: '']);
@@ -73,7 +73,7 @@ The same example is in [examples/quickstart.php](examples/quickstart.php). Every
 ## Handling errors
 
 ```php
-use Dmorenof\SdkRuntime\ApiException;
+use SDKGenerator\Runtime\ApiException;
 
 try {
     // ... any call from the quick start

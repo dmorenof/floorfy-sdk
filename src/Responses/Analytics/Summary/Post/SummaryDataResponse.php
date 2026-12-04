@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace FloorfySDK\Responses\Analytics\Summary\Post;
 
-final class SummaryDataResponse extends \Dmorenof\SdkRuntime\DTO
+final class SummaryDataResponse extends \SDKGenerator\Runtime\DTO
 {
     public float $average_time;
     public int $total_users;
