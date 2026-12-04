@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace FloorfySDK\Requests\Properties\Post;
 
-final class PropertiesDataRequest extends \Dmorenof\SdkRuntime\DTO
+final class PropertiesDataRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'page' => [

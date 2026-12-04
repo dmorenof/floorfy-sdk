@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace FloorfySDK\Requests\Property\Exists\Post;
 
-final class ExistsDataRequest extends \Dmorenof\SdkRuntime\DTO
+final class ExistsDataRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'id_origin',

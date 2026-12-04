@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace FloorfySDK\Responses\Properties\ById;
 
-final class Get extends \Dmorenof\SdkRuntime\DTO
+final class Get extends \SDKGenerator\Runtime\DTO
 {
     public float $amount;
     public int $bathrooms;

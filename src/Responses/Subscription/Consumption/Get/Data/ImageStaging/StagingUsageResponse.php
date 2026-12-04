@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace FloorfySDK\Responses\Subscription\Consumption\Get\Data\ImageStaging;
 
-final class StagingUsageResponse extends \Dmorenof\SdkRuntime\DTO
+final class StagingUsageResponse extends \SDKGenerator\Runtime\DTO
 {
     public int $current;
     public int $limit;

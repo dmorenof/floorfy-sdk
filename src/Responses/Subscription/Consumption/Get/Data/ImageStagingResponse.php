@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace FloorfySDK\Responses\Subscription\Consumption\Get\Data;
 
-final class ImageStagingResponse extends \Dmorenof\SdkRuntime\DTO
+final class ImageStagingResponse extends \SDKGenerator\Runtime\DTO
 {
     public bool $active;
     public ?string $renewal_date;

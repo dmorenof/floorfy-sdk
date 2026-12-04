@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace FloorfySDK\Requests\Folder\Create\Post;
 
-final class CreateDataRequest extends \Dmorenof\SdkRuntime\DTO
+final class CreateDataRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'name',

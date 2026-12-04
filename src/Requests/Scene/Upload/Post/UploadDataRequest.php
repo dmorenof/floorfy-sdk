@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace FloorfySDK\Requests\Scene\Upload\Post;
 
-final class UploadDataRequest extends \Dmorenof\SdkRuntime\DTO
+final class UploadDataRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'file',

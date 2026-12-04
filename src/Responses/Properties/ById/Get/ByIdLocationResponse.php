@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace FloorfySDK\Responses\Properties\ById\Get;
 
-final class ByIdLocationResponse extends \Dmorenof\SdkRuntime\DTO
+final class ByIdLocationResponse extends \SDKGenerator\Runtime\DTO
 {
     public string $address;
     public string $city;

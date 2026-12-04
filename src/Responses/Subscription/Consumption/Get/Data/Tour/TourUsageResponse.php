@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace FloorfySDK\Responses\Subscription\Consumption\Get\Data\Tour;
 
-final class TourUsageResponse extends \Dmorenof\SdkRuntime\DTO
+final class TourUsageResponse extends \SDKGenerator\Runtime\DTO
 {
     public int $current;
     public ?int $limit;

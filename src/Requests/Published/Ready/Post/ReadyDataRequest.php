@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace FloorfySDK\Requests\Published\Ready\Post;
 
-final class ReadyDataRequest extends \Dmorenof\SdkRuntime\DTO
+final class ReadyDataRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'page' => [

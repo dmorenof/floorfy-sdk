@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace FloorfySDK\Responses\Folder\ListResource\Post;
 
-final class ListResourceFoldersResponse extends \Dmorenof\SdkRuntime\DTO
+final class ListResourceFoldersResponse extends \SDKGenerator\Runtime\DTO
 {
     public int $id;
     public string $name;

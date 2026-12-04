@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace FloorfySDK\Responses\Oh\Contacts\Post\UsersItem;
 
-final class UsersItemSessionsResponse extends \Dmorenof\SdkRuntime\DTO
+final class UsersItemSessionsResponse extends \SDKGenerator\Runtime\DTO
 {
     public string $time_end;
     public string $time_start;

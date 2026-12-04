@@ -4,8 +4,8 @@ declare(strict_types=1);
 
 namespace FloorfySDK\Collections\Analytics\Visits\Post\Data;
 
-/** @extends \Dmorenof\SdkRuntime\TypedArray<\FloorfySDK\Responses\Analytics\Visits\Post\Data\DataItemsResponse> */
-final class DataItemsCollection extends \Dmorenof\SdkRuntime\TypedArray
+/** @extends \SDKGenerator\Runtime\TypedArray<\FloorfySDK\Responses\Analytics\Visits\Post\Data\DataItemsResponse> */
+final class DataItemsCollection extends \SDKGenerator\Runtime\TypedArray
 {
     protected string $expected_type = \FloorfySDK\Responses\Analytics\Visits\Post\Data\DataItemsResponse::class;
 }

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace FloorfySDK\Responses\Watermark\Upload\Post;
 
-final class UploadDataResponse extends \Dmorenof\SdkRuntime\DTO
+final class UploadDataResponse extends \SDKGenerator\Runtime\DTO
 {
     public int $id;
     public string $url;

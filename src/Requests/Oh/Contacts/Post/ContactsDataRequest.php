@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace FloorfySDK\Requests\Oh\Contacts\Post;
 
-final class ContactsDataRequest extends \Dmorenof\SdkRuntime\DTO
+final class ContactsDataRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'id',
